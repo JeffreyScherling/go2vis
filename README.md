@@ -2,6 +2,7 @@
 A visualisation with PyVista.
 
 # Usage
+./run.bash
 uv run go2vis
 
 # Installation
