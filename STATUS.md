@@ -1,5 +1,5 @@
 # Status
-2026_12_25 b2ba97c
+2026_12_25 bdb75ad
 
 As of 2026-12-30.
 
@@ -11,7 +11,6 @@ As of 2026-12-30.
 ## Open
 
 - `go2_description/` and its ZIP are still in the Git history and thus on GitHub, although `package.xml` says "Proprietary" and the launch files forbid redistribution without permission from MYBOTSHOP. Removing them would require rewriting the history.
-- Remove `tags` (52 MB, almost entirely entries from `.venv`) from Git and ignore it.
 - Replace the deprecated `scene.dump(concatenate=True)` with `scene.to_geometry()`; trimesh has announced its removal.
 - Remove the dependency `pathlib`, an outdated copy of a standard library module.
 - `.git-update` is a tracked symlink to an absolute path that does not exist.
