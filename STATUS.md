@@ -1,5 +1,5 @@
 # Status
-2026_12_25 51e3d48
+2026_12_25 14e649d
 
 As of 2026-12-30.
 
@@ -11,13 +11,12 @@ As of 2026-12-30.
 
 ## Open
 
-- `go2_description/` and its ZIP are still in the Git history and thus on GitHub, although `package.xml` says "Proprietary" and the launch files forbid redistribution without permission from MYBOTSHOP. Removing them would require rewriting the history.
 - `pycollada` 0.9.3 triggers NumPy deprecation warnings (setting `shape`); a future NumPy version could break loading the meshes.
 
 ## Decisions
 
 - `go2_flat_base.urdf` is the default model.
-- The robot model is not kept in Git; users download it from MYBOTSHOP (since 2026-12-30).
+- The robot model is not kept in Git; users download it from MYBOTSHOP (since 2026-12-30). It was also removed from the history on that day, together with `tags`; all earlier commit hashes changed, so older clones must be cloned again.
 
 ## Known Limitations
 
