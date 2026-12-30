@@ -69,7 +69,7 @@ def main() -> None:
     # Create PyVista visualization
     scene = robot.scene
 
-    mesh = pv.wrap(scene.dump(concatenate=True))
+    mesh = pv.wrap(scene.to_geometry())
 
 
     # Display 3D model
