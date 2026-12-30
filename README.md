@@ -1,13 +1,25 @@
 # Unitree Go2 visualisation
 A visualisation with PyVista.
 
+# Getting started
+The robot model is not part of this repository. Before the first start, download
+[go2_description.zip](https://www.docs.mybotshop.de/downloads/go2_description.zip) (24 MB, from the
+[MYBOTSHOP Go2 documentation](https://www.docs.mybotshop.de/go2.html)) and unpack it in the project
+directory:
+
+```bash
+wget https://www.docs.mybotshop.de/downloads/go2_description.zip
+unzip go2_description.zip
+```
+
+The directory `go2_description/` must then be next to `pyproject.toml`.
+
 # Usage
 ./run.bash
 uv run go2vis
 
 # Installation
 ```bash
-unzip go2_description.zip
 uv add pathlib pycollada pyvista trimesh yourdfpy
 ```
 

@@ -8,3 +8,7 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Third-party robot model, downloaded separately (see README.md)
+/go2_description/
+/go2_description.zip
