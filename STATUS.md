@@ -1,5 +1,5 @@
 # Status
-2026_12_25 c092d45
+2026_12_25 dc96ea6
 
 As of 2026-12-30.
 
@@ -7,12 +7,13 @@ As of 2026-12-30.
 
 - `go2vis` loads `go2_flat_base.urdf` (24 links, 12 actuated joints) and displays it. Checked with off-screen rendering.
 - `go2_om.urdf` (with manipulator arm, 32 links, 17 actuated joints) also loads and renders when selected in the code.
+- Automated tests cover path resolution, missing files and loading both working models.
 
 ## Open
 
 - `go2_description/` and its ZIP are still in the Git history and thus on GitHub, although `package.xml` says "Proprietary" and the launch files forbid redistribution without permission from MYBOTSHOP. Removing them would require rewriting the history.
 - `.git-update` is a tracked symlink to an absolute path that does not exist.
-- There are no automated tests.
+- `pycollada` 0.9.3 triggers NumPy deprecation warnings (setting `shape`); a future NumPy version could break loading the meshes.
 
 ## Decisions
 
