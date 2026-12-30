@@ -27,7 +27,6 @@ The directory `go2_description/` must then be next to `pyproject.toml`.
 
 # Usage
 ./run.bash
-uv run go2vis
 
 # Installation
 ```bash
