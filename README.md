@@ -31,7 +31,7 @@ uv run go2vis
 
 # Installation
 ```bash
-uv add pathlib pycollada pyvista trimesh yourdfpy
+uv add pycollada pyvista trimesh yourdfpy
 ```
 
 # Show packages
@@ -39,7 +39,6 @@ uv add pathlib pycollada pyvista trimesh yourdfpy
 uv tree --depth 1   
 
 3dvis v0.1.0
-├── pathlib v1.0.1
 ├── pycollada v0.9.3
 ├── pyvista v0.49.3
 ├── trimesh v5.2.6

@@ -1,5 +1,5 @@
 # Status
-2026_12_25 ce81e41
+2026_12_25 c092d45
 
 As of 2026-12-30.
 
@@ -11,7 +11,6 @@ As of 2026-12-30.
 ## Open
 
 - `go2_description/` and its ZIP are still in the Git history and thus on GitHub, although `package.xml` says "Proprietary" and the launch files forbid redistribution without permission from MYBOTSHOP. Removing them would require rewriting the history.
-- Remove the dependency `pathlib`, an outdated copy of a standard library module.
 - `.git-update` is a tracked symlink to an absolute path that does not exist.
 - There are no automated tests.
 
