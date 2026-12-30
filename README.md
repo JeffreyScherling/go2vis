@@ -3,8 +3,8 @@ A visualisation with PyVista.
 
 ## ⚠️ WARNING AND DISCLAIMER
 
-> **This software is still under development.** There are no automated tests. The program only
-> displays a 3D model and does not control a robot.
+> **This software is still under development.** Automated tests only cover loading the model, not
+> the display in the window. The program only displays a 3D model and does not control a robot.
 >
 > **Use at your own risk.** The software is provided "as is", without warranty of any kind. To
 > the extent permitted by applicable law, the author is not liable for any damage arising from
